@@ -21,8 +21,8 @@ interface HardLimits {
         // check (OpenAPSSMBPlugin: Round.roundTo(getTargetLowMgdl(), 0.1) -> 180.2). A tighter top (180.0,
         // or even the raw 180.16) makes the loop clamp a valid 10.0 mmol low target and warn every run.
         // (The temp-target low path is checked UNROUNDED, so LIMIT_TEMP_MIN_BG only needs 180.16.)
-        val LIMIT_MIN_BG = 80.0..180.2
-        val LIMIT_MAX_BG = 90.0..200.0
+        val LIMIT_MIN_BG = 78.0..180.2
+        val LIMIT_MAX_BG = 81.0..200.0
         val LIMIT_TARGET_BG = 80.0..200.0
 
         // Very Hard Limits Ranges for Temp Targets [mg/dL]
